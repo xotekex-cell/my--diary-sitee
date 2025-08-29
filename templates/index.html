@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Günlük</title>
+</head>
+<body>
+    <h2>Günlüğüm</h2>
+    <form method="post">
+        <textarea name="entry" rows="4" cols="50"></textarea><br><br>
+        <button type="submit">Kaydet</button>
+    </form>
+    <h3>Kayıtlı Yazılar</h3>
+    <ul>
+    {% for e in entries %}
+        <li>{{ e }}</li>
+    {% endfor %}
+    </ul>
+</body>
+</html>
